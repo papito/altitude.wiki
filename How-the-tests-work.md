@@ -36,17 +36,7 @@ These tests run once against Postgres, so it's critical that **the default test 
 
 This is tricky because we cannot use Mockito with a separate server process - our test thread cannot control that version of the code. What now? Do we log in a user for each request? That sounds cumbersome.
 
-What we do is a total hack and, again, it has to do with the fact that the server is a completely standalone process - it needs to know who is logged in during most requests, normally handled with Scentry.
-
-### Solution:
-
-We have a property global to the app: `AltitudeAppContext.loggedInTestUser`. This user is then returned every time Scentry tries to auth a user via a custom auth strategy - `TestRememberMeStrategy` (it's wired in the mail Altitude object during init, based on the current environment).
-
-Since we cannot access the server process, we need to set the user somehow - so we do this via a web request using `software.altitude.test.support.TestingController`. The controller is only mounted by the test harness and does not exist as far as the other environments are concerned. To sum up, the workflow is:
-
-1. Test harness uses `TestContext` to create a user
-2. A web request is made with user information to the test server, which in turn "remembers" the logged in user until the end of its lifecycle, or until the user is set to something else.
-3. Custom Scentry strategy will return this user during auth, while also setting the thread-local `RequestContext` state to this user.
+The solution is to use a custom Scentry strategy - `TestRememberMeStrategy` (it's wired in the Altitude app during init but only in TEST). The strategy reads a special test-only header which passes the user id, which the calling test should create via `testContext`. Any test that requires a logged-in user should have that header set using the `getUserSessionHeader` helper available in all web-based tests.
 
 # Unit tests
 
