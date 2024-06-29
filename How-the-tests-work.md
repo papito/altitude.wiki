@@ -42,8 +42,16 @@ The solution is to use a custom Scentry strategy - `TestRememberMeStrategy` (it'
 
 Bundled in AllUnitTestSuites.
 
-# Code questions
+# Miscellaneous 
 
 ## Why are all tests annotated with @DoNotDiscover?
 
 Since we run the test suites via bundles, the tests themselves should not be visible to the test runner. Otherwise, the tests will run twice - separately and via a bundle they are in.
+
+## Why do tests create a top-level database connection?
+
+This prevents the service code from committing transactions (because the TX manager sees a connection and assumes it's within a nested transaction block).
+
+This simplifies as-you-go data checks if we are within one big transaction and avoids unlikely but possible race conditions.
+
+In addition, more advanced tricks are possible, such as savepoints, which **are** used. We can rollback an existing transaction and undo previous actions within a single test. This would not be possible if we let the "live" code manage commits.
