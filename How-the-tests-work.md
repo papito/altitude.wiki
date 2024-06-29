@@ -40,7 +40,7 @@ What we do is a total hack and, again, it has to do with the fact that the serve
 
 ### Solution:
 
-We have a property global to the app: `AltitudeAppContext.loggedInTestUser`. This user is then returned every time Scentry tries to auth a user via a custom auth strategy - `TestRememberMeStrategy` (it's wired in the mail Altitude object during init, based on the current environment.
+We have a property global to the app: `AltitudeAppContext.loggedInTestUser`. This user is then returned every time Scentry tries to auth a user via a custom auth strategy - `TestRememberMeStrategy` (it's wired in the mail Altitude object during init, based on the current environment).
 
 Since we cannot access the server process, we need to set the user somehow - so we do this via a web request using `software.altitude.test.support.TestingController`. The controller is only mounted by the test harness and does not exist as far as the other environments are concerned. To sum up, the workflow is:
 
@@ -55,3 +55,5 @@ Bundled in AllUnitTestSuites.
 # Code questions
 
 ## Why are all tests annotated with @DoNotDiscover?
+
+Since we run the test suites via bundles, the tests themselves should not be visible to the test runner. Otherwise, the tests will run twice - separately and via a bundle they are in.
