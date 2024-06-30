@@ -36,7 +36,7 @@ These tests run once against Postgres, so it's critical that **the default test 
 
 This is tricky because we cannot use Mockito with a separate server process - our test thread cannot control that version of the code. What now? Do we log in a user for each request? That sounds cumbersome.
 
-The solution is to use a custom Scentry strategy - `TestRememberMeStrategy` (it's wired in the Altitude app during init but only in TEST). The strategy reads a special test-only header which passes the user id, which the calling test should create via `testContext`. Any test that requires a logged-in user should have that header set using the `getUserSessionHeader` helper available in all web-based tests.
+The solution is to use a custom Scentry strategy - `TestRememberMeStrategy` (it's wired in the Altitude app during init but only in TEST). The strategy reads the user already set in the RequestContext. Where is the user coming from? The **web** controller base class reads special test-only headers that specify user and repository IDs, setting them in the request context if any of those are available.
 
 # Unit tests
 
