@@ -24,7 +24,7 @@ The bundles run **twice** - for Sqlite and Postgres
 
 Bundled in `AllControllerTestSuites`.
 
-In short: **Controller tests run with the suite and the embedded Jetty server in Postgres mode**. 
+In short: **Controller tests run with the suite and the embedded Jetty app instance in Postgres mode**. 
 
 These tests are tricky as Jetty instance and an application is spun up, against which the test web requests are made.
 
