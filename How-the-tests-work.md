@@ -20,17 +20,18 @@ Bundled in AllIntegrationTestSuites.
 
 The bundles run **twice** - for Sqlite and Postgres
 
-# Controller tests
+# Controller tests and the forced Postgres config
 
 Bundled in AllControllerTestSuites.
 
-These are particularly tricky as an application is spun up against which the test web requests are made. This is different from, say Python/Flask where a controller can be tested in-process.
+In short: **Controller tests run with the suite and the embedded Jetty server in Postgres mode**. 
+
+These tests are tricky as Jetty instance and an application is spun up, against which the test web requests are made.
 
 The test app _runs in a different process_ so there is no in-process state that we can use here. In a regular integration test we have a DB connection that we control, committing or rolling it back if needed, but with a separate server process, all of that is out the window. _This is why controller tests need the database re-initialized before each test_.
 
-With controller tests, the test harness can set up the context with `TestContext`, and then after each web request we can use the usual `services` to inspect the state of the database - the server process is separate but the database is the same.
+These Controller tests run only once against Postgres, and this is why the reference test config forces Postgres.
 
-These tests run once against Postgres, so it's critical that **the default test configuration for the server is Postgres**. If the the tests are Postgres and the test server starts under Sqlite, you will get weird errors. Should these run under each DB? Probably, but the configuration setup needs to be reworked completely.
 
 ## Auth with controller tests
 
