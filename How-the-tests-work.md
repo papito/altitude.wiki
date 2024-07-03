@@ -26,11 +26,9 @@ Bundled in `AllControllerTestSuites`.
 
 In short: **Controller tests run with the suite and the embedded Jetty app instance in Postgres mode**. 
 
-These tests are tricky as Jetty instance and an application is spun up, against which the test web requests are made.
+These are tricky as Scalatra Tests base spins up an app instance in embedded Jetty mode before we can do anything about it, and that app will pickup whatever is the _default_. This means we need to choose one default DB and run with it.
 
-The test app _runs in a different process_ so there is no in-process state that we can use here. In a regular integration test we have a DB connection that we control, committing or rolling it back if needed, but with a separate server process, all of that is out the window. _This is why controller tests need the database re-initialized before each test_.
-
-These Controller tests run only once against Postgres, and this is why the reference test config forces Postgres.
+This is why the reference test config forces Postgres.
 
 
 ## Auth with controller tests
