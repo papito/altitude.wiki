@@ -2,43 +2,55 @@
 
 **FIRST OF ALL** - here is the only accessible [crash course](https://github.com/NetLogo/Vid-Extension/blob/c5177714cb2de0783ad639a7bc1a63978e678200/BUILDING.md) for how OpenCV, JavaCV, JavaCPP dependencies are related, and how to build it for each platform.
 
+
 * Platform-specific setup using `sbt-javacpp` presets. Also a very good example of Akka stream processing (advanced stuff here):
 
     https://github.com/duanebester/streaming-ocr
+
 
 * Another, slightly different way to do the above:
    
     https://github.com/pupudu/javacv-examples/blob/master/OpenCV2_Cookbook/build.sbt
 
+
 * The OG JavaCV SBT plugin - here specifically explains how to build for other platforms
 
     https://github.com/bytedeco/sbt-javacv
+
 
 * JavaCV - what JavaCV SBT wraps, also has manual JAR install instructions
 
    https://github.com/bytedeco/javacv
 
+
 # Face detection
+
 
 * OpenCV classifier data for Haar cascade classifier:
 
     https://github.com/opencv/opencv/tree/master/data/haarcascades
 
+
 * A very simple method to detect a face with a classifier and draw a bounding rectangle around it (2016)
 
     [https://github.com/PhilAndrew/scalaopencv...](https://github.com/PhilAndrew/scalaopencv/blob/55a29225cc6c5b445c801d7d10bd009e0c397a20/src/main/scala/works/DetectFaceDemo.scala)
+
 
 * Ancient face detection code, says "Scala" but the project is Java. (2013)
 
     https://github.com/vspiewak/opencv-scala-sample/blob/master/src/main/java/FaceDetector.java 
 
+
 * TUTORIAL: [Facial Recognition Using OpenCV In Java: A Developer‘s Guide](https://www.bomberbot.com/java/facial-recognition-using-opencv-in-java-a-developers-guide/)
 
+
 * TUTORIAL: [Image Processing in Java – Face Detection](https://www.geeksforgeeks.org/image-processing-in-java-face-detection/)
+
 
 * ExoVisix - Advanced example with multiple classifiers and video frame grabbers: 
 
     https://github.com/anupsarkar-dev/ExoVisix/blob/master/src/application/FaceDetector.java
+
 
 # Face recognition
 
@@ -46,12 +58,19 @@
 
     [OpenCVFaceRecognizer](https://github.com/bytedeco/javacv/blob/master/samples/OpenCVFaceRecognizer.java)
 
+
 * ExoVisix example (see detection example above)
     
     https://github.com/anupsarkar-dev/ExoVisix/blob/master/src/application/FaceRecognizer.java
 
+
 # Image manipulation
 
-* Decoding JPEG bytes into a Mat? (2016)
+* Converting BUfferedImage or byte array into a Mat object:
+   
+   https://stackoverflow.com/questions/14958643/converting-bufferedimage-to-mat-in-opencv
+
+
+* Not sure how useful this is compared to the above, but it's recent:
 
     https://github.com/bytedeco/javacv/issues/384
