@@ -26,6 +26,7 @@
 
     https://github.com/vspiewak/opencv-scala-sample/blob/master/src/main/java/FaceDetector.java 
 
+* TUTORIAL: [Facial Recognition Using OpenCV In Java: A Developer‘s Guide](https://www.bomberbot.com/java/facial-recognition-using-opencv-in-java-a-developers-guide/)
 
 # Face recognition
 
