@@ -22,7 +22,7 @@
 
     [https://github.com/PhilAndrew/scalaopencv...](https://github.com/PhilAndrew/scalaopencv/blob/55a29225cc6c5b445c801d7d10bd009e0c397a20/src/main/scala/works/DetectFaceDemo.scala)
 
-* Ancient face detection code, says "Scala" but the project is Java.
+* Ancient face detection code, says "Scala" but the project is Java. (2013)
 
     https://github.com/vspiewak/opencv-scala-sample/blob/master/src/main/java/FaceDetector.java 
 
