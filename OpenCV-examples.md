@@ -12,6 +12,9 @@
 
     https://github.com/bytedeco/sbt-javacv
 
+* JavaCV - what JavaCV SBT wraps, also has manual JAR instructions
+
+   https://github.com/bytedeco/javacv
 
 # Face detection
 
