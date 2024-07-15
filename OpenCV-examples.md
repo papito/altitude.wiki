@@ -18,6 +18,10 @@
 
 # Face detection
 
+* OpenCV classifier data for Haar cascade classifier:
+
+    https://github.com/opencv/opencv/tree/master/data/haarcascades
+
 * A very simple method to detect a face with a classifier and draw a bounding rectangle around it (2016)
 
     [https://github.com/PhilAndrew/scalaopencv...](https://github.com/PhilAndrew/scalaopencv/blob/55a29225cc6c5b445c801d7d10bd009e0c397a20/src/main/scala/works/DetectFaceDemo.scala)
