@@ -16,7 +16,7 @@
 
 # Face recognition
 
-* "The solution is very inefficient in its current form as the training model is built at each run, however it shows what's needed to make it work." 
+* "The solution is very inefficient in its current form as the training model is built at each run, however it shows what's needed to make it work." (2019)
 
     [OpenCVFaceRecognizer](https://github.com/bytedeco/javacv/blob/master/samples/OpenCVFaceRecognizer.java)
 
