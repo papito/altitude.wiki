@@ -1,8 +1,12 @@
 # Setup 
 
-* Example of platform-specific setup using `sbt-javacpp` presets. Also a very good example of Akka stream processing (advanced stuff here):
+* Platform-specific setup using `sbt-javacpp` presets. Also a very good example of Akka stream processing (advanced stuff here):
 
     https://github.com/duanebester/streaming-ocr
+
+* Another, slightly different way to do the above:
+   
+    https://github.com/pupudu/javacv-examples/blob/master/OpenCV2_Cookbook/build.sbt
 
 # Face detection
 
