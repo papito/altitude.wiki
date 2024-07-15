@@ -22,6 +22,11 @@
 
     [https://github.com/PhilAndrew/scalaopencv...](https://github.com/PhilAndrew/scalaopencv/blob/55a29225cc6c5b445c801d7d10bd009e0c397a20/src/main/scala/works/DetectFaceDemo.scala)
 
+* Ancient face detection code, says "Scala" but the project is Java.
+
+    https://github.com/vspiewak/opencv-scala-sample/blob/master/src/main/java/FaceDetector.java 
+
+
 # Face recognition
 
 * "The solution is very inefficient in its current form as the training model is built at each run, however it shows what's needed to make it work." (2019)
