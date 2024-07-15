@@ -30,11 +30,19 @@
 
 * TUTORIAL: [Image Processing in Java – Face Detection](https://www.geeksforgeeks.org/image-processing-in-java-face-detection/)
 
+* ExoVisix - Advanced example with multiple classifiers and video frame grabbers: 
+
+    https://github.com/anupsarkar-dev/ExoVisix/blob/master/src/application/FaceDetector.java
+
 # Face recognition
 
 * "The solution is very inefficient in its current form as the training model is built at each run, however it shows what's needed to make it work." (2019)
 
     [OpenCVFaceRecognizer](https://github.com/bytedeco/javacv/blob/master/samples/OpenCVFaceRecognizer.java)
+
+* ExoVisix example (see detection example above)
+    
+    https://github.com/anupsarkar-dev/ExoVisix/blob/master/src/application/FaceRecognizer.java
 
 # Image manipulation
 
