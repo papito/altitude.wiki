@@ -28,6 +28,8 @@
 
 * TUTORIAL: [Facial Recognition Using OpenCV In Java: A Developer‘s Guide](https://www.bomberbot.com/java/facial-recognition-using-opencv-in-java-a-developers-guide/)
 
+* TUTORIAL: [Image Processing in Java – Face Detection](https://www.geeksforgeeks.org/image-processing-in-java-face-detection/)
+
 # Face recognition
 
 * "The solution is very inefficient in its current form as the training model is built at each run, however it shows what's needed to make it work." (2019)
