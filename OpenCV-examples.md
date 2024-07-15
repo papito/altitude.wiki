@@ -13,3 +13,9 @@
 * A very simple method to detect a face with a classifier and draw a bounding rectangle around it.
 
     [https://github.com/PhilAndrew/scalaopencv...](https://github.com/PhilAndrew/scalaopencv/blob/55a29225cc6c5b445c801d7d10bd009e0c397a20/src/main/scala/works/DetectFaceDemo.scala)
+
+# Face recognition
+
+* "The solution is very inefficient in its current form as the training model is built at each run, however it shows what's needed to make it work." 
+
+    [OpenCVFaceRecognizer](https://github.com/bytedeco/javacv/blob/master/samples/OpenCVFaceRecognizer.java)
