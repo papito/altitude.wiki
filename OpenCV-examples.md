@@ -19,3 +19,9 @@
 * "The solution is very inefficient in its current form as the training model is built at each run, however it shows what's needed to make it work." 
 
     [OpenCVFaceRecognizer](https://github.com/bytedeco/javacv/blob/master/samples/OpenCVFaceRecognizer.java)
+
+# Image manipulation
+
+* Decoding JPEG bytes into a Mat? (2016)
+
+    https://github.com/bytedeco/javacv/issues/384
