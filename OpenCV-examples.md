@@ -8,15 +8,16 @@
    
     https://github.com/pupudu/javacv-examples/blob/master/OpenCV2_Cookbook/build.sbt
 
+* The OG JavaCV SBT plugin - here specifically explains how to build for other platforms
+
+    https://github.com/bytedeco/sbt-javacv
+
+
 # Face detection
 
 * A very simple method to detect a face with a classifier and draw a bounding rectangle around it (2016)
 
     [https://github.com/PhilAndrew/scalaopencv...](https://github.com/PhilAndrew/scalaopencv/blob/55a29225cc6c5b445c801d7d10bd009e0c397a20/src/main/scala/works/DetectFaceDemo.scala)
-
-* The OG JavaCV SBT plugin - here specifically explains how to build for other platforms
-
-    https://github.com/bytedeco/sbt-javacv
 
 # Face recognition
 
