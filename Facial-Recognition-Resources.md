@@ -15,7 +15,7 @@ Mostly Java/Scala OpenCV resources but there are some tutorials for other langua
     https://github.com/pupudu/javacv-examples/blob/master/OpenCV2_Cookbook/build.sbt
 
 
-* The OG JavaCV SBT plugin - here specifically explains how to build for other platforms
+* The JavaCV SBT plugin - here specifically explains how to build for other platforms
 
     https://github.com/bytedeco/sbt-javacv
 
