@@ -78,13 +78,6 @@
     https://github.com/anupsarkar-dev/ExoVisix/blob/master/src/application/FaceRecognizer.java
 
 
-# Image manipulation
+# Object detection
 
-* Converting BUfferedImage or byte array into a Mat object:
-   
-   https://stackoverflow.com/questions/14958643/converting-bufferedimage-to-mat-in-opencv
-
-
-* Not sure how useful this is compared to the above, but it's recent:
-
-    https://github.com/bytedeco/javacv/issues/384
+https://opencv-tutorial.readthedocs.io/en/latest/yolo/yolo.html
