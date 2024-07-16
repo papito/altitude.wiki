@@ -86,7 +86,7 @@ Mostly Java/Scala OpenCV resources but there are some tutorials for other langua
 
     https://facerec.gjung.com/FaceDetection
 
-* (Python) - https://pyimagesearch.com/2018/09/24/opencv-face-recognition/
+* (Python) - Detect, embed, recognize with OpenCV: https://pyimagesearch.com/2018/09/24/opencv-face-recognition/
 
 * The overall tutorial for the above: https://pyimagesearch.com
 
