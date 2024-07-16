@@ -25,10 +25,16 @@
 
 # Face detection
 
+* DNN detection question and tutorial (Haar has awful results):
+    
+    https://stackoverflow.com/questions/63122406/face-recognition-does-not-detect-any-with-opencv
+    https://learnopencv.com/face-detection-opencv-dlib-and-deep-learning-c-python/
+    https://towardsdatascience.com/face-detection-models-which-to-use-and-why-d263e82c302c
 
 * OpenCV classifier data for Haar cascade classifier:
 
     https://github.com/opencv/opencv/tree/master/data/haarcascades
+  
 
 
 * A very simple method to detect a face with a classifier and draw a bounding rectangle around it (2016)
