@@ -1,3 +1,5 @@
+Mostly Java/Scala OpenCV resources but there are some tutorials for other languages/frameworks, if they do a good job explaining the concepts behind the problem.
+
 # Setup 
 
 **FIRST OF ALL** - here is the only accessible [crash course](https://github.com/NetLogo/Vid-Extension/blob/c5177714cb2de0783ad639a7bc1a63978e678200/BUILDING.md) for how OpenCV, JavaCV, JavaCPP dependencies are related, and how to build it for each platform.
@@ -80,9 +82,11 @@
 
 # All-together tutorials
 
-* This is in C#, but a very impressive runnable and online demo of face dectection/recognition:
+* C# - a very impressive runnable and online demo of face detection/recognition:
 
     https://facerec.gjung.com/FaceDetection
+
+* (Python) - https://pyimagesearch.com/2018/09/24/opencv-face-recognition/
 
 
 # Object detection
