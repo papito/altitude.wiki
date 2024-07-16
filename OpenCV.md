@@ -25,11 +25,19 @@
 
 # Face detection
 
+## Deep net
+
+* OpenCV cookbook example
+
+    [Ex1FaceDetection.scala](https://github.com/bytedeco/javacv-examples/blob/67e24bd993f18e34bd9b4195cdf7c26ff80c34ba/OpenCV_Cookbook/src/main/scala/opencv_cookbook/chapter15/Ex1FaceDetection.scala)
+
 * DNN detection question and tutorial (Haar has awful results):
     
     https://stackoverflow.com/questions/63122406/face-recognition-does-not-detect-any-with-opencv
     https://learnopencv.com/face-detection-opencv-dlib-and-deep-learning-c-python/
     https://towardsdatascience.com/face-detection-models-which-to-use-and-why-d263e82c302c
+
+## Haar Cascade 
 
 * OpenCV classifier data for Haar cascade classifier:
 
