@@ -77,6 +77,11 @@
     
     https://github.com/anupsarkar-dev/ExoVisix/blob/master/src/application/FaceRecognizer.java
 
+# All-together tutorials
+
+* This is in C#, but a very impressive runnable and online demo of face dectection/recognition:
+
+    https://facerec.gjung.com/FaceDetection
 
 # Object detection
 
