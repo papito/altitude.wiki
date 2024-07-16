@@ -94,3 +94,5 @@ Mostly Java/Scala OpenCV resources but there are some tutorials for other langua
 # Object detection
 
 https://opencv-tutorial.readthedocs.io/en/latest/yolo/yolo.html
+
+https://docs.opencv.org/3.4/d0/d6c/tutorial_dnn_android.html
