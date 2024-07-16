@@ -37,7 +37,7 @@
     https://learnopencv.com/face-detection-opencv-dlib-and-deep-learning-c-python/
     https://towardsdatascience.com/face-detection-models-which-to-use-and-why-d263e82c302c
 
-## Haar Cascade 
+## Haar Cascade (do not use, for reference only)
 
 * OpenCV classifier data for Haar cascade classifier:
 
@@ -77,11 +77,13 @@
     
     https://github.com/anupsarkar-dev/ExoVisix/blob/master/src/application/FaceRecognizer.java
 
+
 # All-together tutorials
 
 * This is in C#, but a very impressive runnable and online demo of face dectection/recognition:
 
     https://facerec.gjung.com/FaceDetection
+
 
 # Object detection
 
