@@ -1,4 +1,4 @@
-Mostly Java/Scala OpenCV resources but there are some tutorials for other languages/frameworks, if they do a good job explaining the concepts behind the problem.
+Mostly Java/Scala OpenCV resources but there are some tutorials for other languages/frameworks, if they do a good job explaining things.
 
 # Setup 
 
