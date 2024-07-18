@@ -81,6 +81,8 @@ Mostly Java/Scala OpenCV resources but there are some tutorials for other langua
 
     The C++ version of usage is [here](https://docs.opencv.org/4.x/d0/dd4/tutorial_dnn_face.html)
 
+    Java version but using any recognizer [example](https://answers.opencv.org/question/220163/face-embedding-calculation-from-java/)
+
 * ExoVisix example (see detection example above)
     
     https://github.com/anupsarkar-dev/ExoVisix/blob/master/src/application/FaceRecognizer.java
