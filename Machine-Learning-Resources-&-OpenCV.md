@@ -79,7 +79,7 @@ Mostly Java/Scala OpenCV resources but there are some tutorials for other langua
 
     [https://docs.opencv.org/4.x/javadoc/org/opencv/objdetect/FaceRecognizerSF.html)
 
-    The C++ version of usage is [](https://docs.opencv.org/4.x/d0/dd4/tutorial_dnn_face.html)
+    The C++ version of usage is [here](https://docs.opencv.org/4.x/d0/dd4/tutorial_dnn_face.html)
 
 * ExoVisix example (see detection example above)
     
