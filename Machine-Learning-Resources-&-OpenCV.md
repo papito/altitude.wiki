@@ -83,6 +83,8 @@ Mostly Java/Scala OpenCV resources but there are some tutorials for other langua
 
     ❗ ❗ ❗ [Example of modern YUNET/SF detection/comparison](    https://github.com/opencv/opencv_zoo/issues/195)
 
+    [isFaceSimilar()](https://github.com/rh-id/a-jarwis/blob/6715e14c6968b80eb4db1f3bf357d10fa4b69a4f/ml-engine/src/main/java/m/co/rh/id/a_jarwis/ml_engine/provider/component/FaceEngine.java#L184)
+
     Java version of comparing faces but using any recognizer [example](https://answers.opencv.org/question/220163/face-embedding-calculation-from-java/)
 
 
