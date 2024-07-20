@@ -1,5 +1,9 @@
 Mostly Java/Scala OpenCV resources but there are some tutorials for other languages/frameworks, if they do a good job explaining things.
 
+# Library reading room
+
+[What is the best face detector model?](https://medium.com/pythons-gurus/what-is-the-best-face-detector-ab650d8c1225)
+
 # Setup 
 
 **FIRST OF ALL** - here is the only accessible [crash course](https://github.com/NetLogo/Vid-Extension/blob/c5177714cb2de0783ad639a7bc1a63978e678200/BUILDING.md) for how OpenCV, JavaCV, JavaCPP dependencies are related, and how to build it for each platform.
