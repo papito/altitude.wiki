@@ -118,8 +118,14 @@ Why is the file so small?
 * (Python) - Detect, embed, recognize with OpenCV: https://pyimagesearch.com/2018/09/24/opencv-face-recognition/
 
 
-# Object detection
+# Object detection / other
 
-https://opencv-tutorial.readthedocs.io/en/latest/yolo/yolo.html
+* YOLO
+    https://opencv-tutorial.readthedocs.io/en/latest/yolo/yolo.html
 
-https://docs.opencv.org/3.4/d0/d6c/tutorial_dnn_android.html
+* Object detection tutorial for Java/Android
+    https://docs.opencv.org/3.4/d0/d6c/tutorial_dnn_android.html
+
+* Example of gender recognizer? 
+    
+    https://github.com/igr/hey-you/blob/master/src/main/java/com/oblac/hy/UserRecognizer.java
