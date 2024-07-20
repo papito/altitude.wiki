@@ -71,6 +71,18 @@ Mostly Java/Scala OpenCV resources but there are some tutorials for other langua
 
     https://github.com/anupsarkar-dev/ExoVisix/blob/master/src/application/FaceDetector.java
 
+# RetinaFace
+
+Supposed to be THE best open-source model. 
+
+Output is here -  particularly the 10x landmark matrix that we MIGHT be able to use with SFACE align and crop.
+
+https://docs.openvino.ai/archive/2021.3/omz_models_model_retinaface_resnet50.html
+
+Original question and code is here: https://stackoverflow.com/questions/76497427/javacv-dnn-retinaface-model-how-to-get-the-face-and-landmark-information
+
+Caffemodel: https://github.com/cholihao/Retinaface-caffe/tree/master/caffemodel 
+Why is the file so small?
 
 # Face recognition
 
