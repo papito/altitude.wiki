@@ -127,7 +127,3 @@ Why is the file so small?
 
 * Object detection tutorial for Java/Android
     https://docs.opencv.org/3.4/d0/d6c/tutorial_dnn_android.html
-
-* Example of gender recognizer? 
-    
-    https://github.com/igr/hey-you/blob/master/src/main/java/com/oblac/hy/UserRecognizer.java
