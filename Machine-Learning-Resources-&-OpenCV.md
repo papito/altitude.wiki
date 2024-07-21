@@ -88,6 +88,10 @@ Why is the file so small?
 
 # Face recognition
 
+* A recognition service from an ML course - DNN and embeddings:
+
+     https://github.com/iproduct/course-ml/blob/main/10-ml-h2o/src/main/java/org/iproduct/ml/h2o/opencv/FaceRecognition.java
+
 * "The solution is very inefficient in its current form as the training model is built at each run, however it shows what's needed to make it work." (2019)
 
     [OpenCVFaceRecognizer](https://github.com/bytedeco/javacv/blob/master/samples/OpenCVFaceRecognizer.java)
