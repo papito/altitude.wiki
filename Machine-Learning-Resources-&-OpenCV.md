@@ -4,7 +4,7 @@ Mostly Java/Scala OpenCV resources but there are some tutorials for other langua
 
 [What is the best face detector model?](https://medium.com/pythons-gurus/what-is-the-best-face-detector-ab650d8c1225)
 
-[Description of the three available face recognizers](https://www.superdatascience.com/blogs/opencv-face-recognition) on OpenCV. (Not SFace).
+[Description of the three available face recognizers](https://www.superdatascience.com/blogs/opencv-face-recognition) in OpenCV. (Not SFace).
 
 # Setup 
 
