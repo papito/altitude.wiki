@@ -109,6 +109,10 @@ Why is the file so small?
 
     Java version of comparing faces but using any recognizer [example](https://answers.opencv.org/question/220163/face-embedding-calculation-from-java/)
 
+* Android example with face recognition and pretty involving face-matching:
+
+    https://github.com/thfhongfeng/AndroidAppTemplate/blob/master/lib_face_dr/src/main/java/com/pine/app/lib/face/matcher/opencv/algorithm/SFMatchAlgorithm.java
+
 
 * ExoVisix example (see detection example above)
     
