@@ -6,6 +6,8 @@ Mostly Java/Scala OpenCV resources but there are some tutorials for other langua
 
 [Description of the three available face recognizers](https://www.superdatascience.com/blogs/opencv-face-recognition) in OpenCV. (Not SFace).
 
+[Face recognition with OpenCV](https://docs.opencv.org/2.4/modules/contrib/doc/facerec/facerec_tutorial.html)
+
 # Setup 
 
 **FIRST OF ALL** - here is the only accessible [crash course](https://github.com/NetLogo/Vid-Extension/blob/c5177714cb2de0783ad639a7bc1a63978e678200/BUILDING.md) for how OpenCV, JavaCV, JavaCPP dependencies are related, and how to build it for each platform.
