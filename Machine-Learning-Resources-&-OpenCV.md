@@ -45,6 +45,10 @@ Mostly Java/Scala OpenCV resources but there are some tutorials for other langua
     https://learnopencv.com/face-detection-opencv-dlib-and-deep-learning-c-python/
     https://towardsdatascience.com/face-detection-models-which-to-use-and-why-d263e82c302c
 
+* TUTORIAL: Face detection pipeline with Akka
+
+    https://beachape.com/blog/2016/03/14/scala-and-opencv-ep-2-akka-face-detector/
+
 ## Haar Cascade (do not use, for reference only)
 
 * OpenCV classifier data for Haar cascade classifier:
