@@ -137,9 +137,10 @@ Why is the file so small?
 
 * A very good [StackOverflow response](https://stackoverflow.com/questions/11541154/checking-images-for-similarity-with-opencv), describing methods, with code examples: 
 
-* Nearest-neighbor vector search - [Facebook FIASS](https://engineering.fb.com/2017/03/29/data-infrastructure/faiss-a-library-for-efficient-similarity-search/)
+* DiskANN library
+    https://github.com/microsoft/DiskANN
 
-    Does this have a Java interface?
+* Nearest-neighbor vector search - [Facebook FIASS](https://engineering.fb.com/2017/03/29/data-infrastructure/faiss-a-library-for-efficient-similarity-search/)
 
 # Object detection / other
 
