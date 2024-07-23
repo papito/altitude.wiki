@@ -133,16 +133,21 @@ Why is the file so small?
 
 * (Python) - Detect, embed, recognize with OpenCV: https://pyimagesearch.com/2018/09/24/opencv-face-recognition/
 
+
 # Similarity search
 
 * A very good [StackOverflow response](https://stackoverflow.com/questions/11541154/checking-images-for-similarity-with-opencv), describing methods, with code examples: 
+
+* OpenCV [Template search docs](https://docs.opencv.org/4.x/d4/dc6/tutorial_py_template_matching.html)
 
 * DiskANN library
     https://github.com/microsoft/DiskANN
 
 * Nearest-neighbor vector search - [Facebook FIASS](https://engineering.fb.com/2017/03/29/data-infrastructure/faiss-a-library-for-efficient-similarity-search/)
 
+
 # Object detection / other
+
 
 * YOLO
     https://opencv-tutorial.readthedocs.io/en/latest/yolo/yolo.html
