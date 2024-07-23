@@ -133,6 +133,9 @@ Why is the file so small?
 
 * (Python) - Detect, embed, recognize with OpenCV: https://pyimagesearch.com/2018/09/24/opencv-face-recognition/
 
+# Similarity search
+
+* A very good [StackOverflow response](https://stackoverflow.com/questions/11541154/checking-images-for-similarity-with-opencv), describing methods, with code examples: 
 
 # Object detection / other
 
