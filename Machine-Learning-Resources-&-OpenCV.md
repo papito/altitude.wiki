@@ -124,6 +124,10 @@ Why is the file so small?
     
     https://github.com/anupsarkar-dev/ExoVisix/blob/master/src/application/FaceRecognizer.java
 
+* An approach to unsupervised clustering of unknown faces:
+ 
+    https://bitsearch.blogspot.com/2013/02/unsupervised-face-clustering-with-opencv.html
+
 
 # All-together tutorials
 
