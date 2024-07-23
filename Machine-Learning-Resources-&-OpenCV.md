@@ -79,7 +79,7 @@ Mostly Java/Scala OpenCV resources but there are some tutorials for other langua
 
     https://github.com/anupsarkar-dev/ExoVisix/blob/master/src/application/FaceDetector.java
 
-# RetinaFace
+## RetinaFace
 
 Supposed to be THE best open-source model. 
 
