@@ -6,6 +6,8 @@ Mostly Java/Scala OpenCV resources but there are some tutorials for other langua
 
 [Description of the three available face recognizers](https://www.superdatascience.com/blogs/opencv-face-recognition) in OpenCV. (Not SFace).
 
+[How LBPH recognition works](https://towardsdatascience.com/face-recognition-how-lbph-works-90ec258c3d6b)
+
 [Face recognition with OpenCV](https://docs.opencv.org/2.4/modules/contrib/doc/facerec/facerec_tutorial.html)
 
 # Setup 
