@@ -12,7 +12,7 @@ Mostly Java/Scala OpenCV resources but there are some tutorials for other langua
 
 # Setup 
 
-**FIRST OF ALL** - here is the only accessible [crash course](https://github.com/NetLogo/Vid-Extension/blob/c5177714cb2de0783ad639a7bc1a63978e678200/BUILDING.md) for how OpenCV, JavaCV, JavaCPP dependencies are related, and how to build it for each platform.
+**FIRST OF ALL** - here is an accessible [crash course](https://github.com/NetLogo/Vid-Extension/blob/c5177714cb2de0783ad639a7bc1a63978e678200/BUILDING.md) for how OpenCV, JavaCV, JavaCPP dependencies are related, and how to build it for each platform. It's not you it's them.
 
 
 * Platform-specific setup using `sbt-javacpp` presets. Also a very good example of Akka stream processing (advanced stuff here):
