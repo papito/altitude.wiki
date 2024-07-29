@@ -26,7 +26,7 @@ Bundled in `AllControllerTestSuites`.
 
 **Controller tests run with the suite and the embedded Jetty app instance in Postgres mode**. 
 
-Controller tests are very challenging as it involves Scalatra test framework spinning up an embedded jetty and its own servlet context before our tests even initialize. This calls for different setup/teardown patterns compared to service-level tests (the database needs to be reset before every test, for example). 
+Controller tests are challenging as it involves Scalatra test framework spinning up an embedded Jetty and its own servlet context before our tests even initialize. This calls for different setup/teardown patterns compared to service-level tests (the database needs to be reset before every test, for example). 
 
 The problem is with the embedded Jetty starting an app instance before we get to set up our code. While we can tell an integration test which DB engine to use, the separate servlet context grabs the default and runs with it. All of that compounds to making controller tests run under both DB engines within one `sbt test` command a pretty gnarly task, so the solution is to force the controller test bundle run once - under Postgres. 
 
@@ -40,7 +40,7 @@ Making this work IS technically possible using Typescript Config ENV overrides a
 
 This is tricky because we cannot use Mockito with a separate server process - our test thread cannot control that version of the code. What now? Do we log in a user for each request? That sounds cumbersome.
 
-The solution is to use a custom Scentry strategy - `TestRememberMeStrategy` (it's wired in the Altitude app during init but only in TEST). The strategy reads the user already set in the RequestContext. Where is the user coming from? The **web** controller base class reads special test-only headers that specify user and repository IDs, setting them in the request context if any of those are available.
+The solution is to use a custom Scentry strategy - `TestRememberMeStrategy` (it's wired in the Altitude app during init but only in TEST). The strategy reads special test-only headers that specify user and repository IDs, setting them in the request context when a login is required.
 
 # Unit tests
 
