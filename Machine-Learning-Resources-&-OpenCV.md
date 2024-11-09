@@ -110,7 +110,7 @@ Caffemodel: https://github.com/cholihao/Retinaface-caffe/tree/master/caffemodel
 
     The C++ version of usage is [here](https://docs.opencv.org/4.x/d0/dd4/tutorial_dnn_face.html)
 
-    ❗ ❗ ❗ [Example of modern YUNET/SF detection/comparison](    https://github.com/opencv/opencv_zoo/issues/195)
+    ❗ ❗ ❗ [Example of a much better and practical YUNET/SF detection/comparison](    https://github.com/opencv/opencv_zoo/issues/195)
 
     [isFaceSimilar()](https://github.com/rh-id/a-jarwis/blob/6715e14c6968b80eb4db1f3bf357d10fa4b69a4f/ml-engine/src/main/java/m/co/rh/id/a_jarwis/ml_engine/provider/component/FaceEngine.java#L184)
 
