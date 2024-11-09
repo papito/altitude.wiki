@@ -92,7 +92,6 @@ https://docs.openvino.ai/archive/2021.3/omz_models_model_retinaface_resnet50.htm
 Original question and code is here: https://stackoverflow.com/questions/76497427/javacv-dnn-retinaface-model-how-to-get-the-face-and-landmark-information
 
 Caffemodel: https://github.com/cholihao/Retinaface-caffe/tree/master/caffemodel 
-Why is the file so small?
 
 # Face recognition
 
