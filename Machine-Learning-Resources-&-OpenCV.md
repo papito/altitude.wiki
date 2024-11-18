@@ -37,7 +37,7 @@ Mostly Java/Scala OpenCV resources but there are some tutorials for other langua
 
 # Face detection
 
-## Deep net
+## DeepNet
 
 * OpenCV cookbook example
 
