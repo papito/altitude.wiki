@@ -16,7 +16,7 @@ BUT the following style in inline JavaScript (to avoid confusion):
 <%= person.persistedId %>
 ```
 
-### SSP Scala imports
+### Scala imports
 
 ```velocity
 <% import software.altitude.core.models.Person %>
