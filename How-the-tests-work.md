@@ -16,13 +16,13 @@ test("Upload with multiple files", Focused) {
 
 # Integration tests
 
-Bundled in `AllIntegrationTestSuites`.
+Bundled in `AllIntegrationTestSuites`
 
 The bundles run **twice** - for Sqlite and Postgres
 
 # Controller tests and the forced Postgres config
 
-Bundled in `AllControllerTestSuites`.
+Bundled in `AllControllerTestSuites`
 
 **Controller tests run with the suite and the embedded Jetty app instance in Postgres mode**. 
 
@@ -44,7 +44,7 @@ The solution is to use a custom Scentry strategy - `TestRememberMeStrategy` (it'
 
 # Unit tests
 
-Bundled in `AllUnitTestSuites`.
+Bundled in `AllUnitTestSuites`
 
 # Miscellaneous 
 
