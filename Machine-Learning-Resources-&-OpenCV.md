@@ -1,6 +1,6 @@
 Mostly Java/Scala OpenCV resources but there are some tutorials for other languages/frameworks, if they do a good job explaining things.
 
-# Library reading room
+# Reading material
 
 [What is the best face detector model?](https://medium.com/pythons-gurus/what-is-the-best-face-detector-ab650d8c1225)
 
