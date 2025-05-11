@@ -36,3 +36,30 @@ testApp.txManager.withTransaction {
 }
 
 ```
+
+### Creating assets
+
+```scala
+    val assets = 1 to 5 map { _ =>
+      testContext.persistAsset()
+    }
+
+```
+
+```scala
+val assets = List.fill(5)(testContext.persistAsset())
+```
+
+### Creating assets with people and faces
+
+```scala
+val people = List.fill(2)(testApp.service.person.addPerson(Person()))
+testContext.addTestFacesAndAssets(people, assetCount = totalAssets)
+```
+
+> [!WARNING]  
+> The "faces" are not valid faces, but contain valid binary data.
+
+## Creating assets with custom data
+
+`makeAsset` and `persistAsset` has override options to make assets in folders, triaged, recycled, etc...
